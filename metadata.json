@@ -1,0 +1,7 @@
+{
+  "name": "VisiInvoice AI",
+  "description": "A visual invoice builder with drag-and-drop text and image placement, powered by Gemini for intelligent content generation and layout suggestions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
