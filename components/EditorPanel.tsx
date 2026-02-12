@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { InvoiceElement, InvoiceItem } from '../types';
 import { improveText } from '../services/geminiService';
